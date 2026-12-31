@@ -1,11 +1,14 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
@@ -14,8 +17,10 @@ import com.mystock.app.data.db.DuePartyEntity
 import com.mystock.app.ui.components.*
 import com.mystock.app.viewmodel.MyStockViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DuesScreen(vm: MyStockViewModel) {
+    val context = LocalContext.current
     val parties by vm.dueParties.collectAsState()
     var showAdd by remember { mutableStateOf(false) }
     var adjusting by remember { mutableStateOf<DuePartyEntity?>(null) }
@@ -57,7 +62,7 @@ fun DuesScreen(vm: MyStockViewModel) {
         onSave = { name, phone, direction, paise ->
             vm.addDueParty(name, phone, direction, paise) {
                 showAdd = false
-                vm.showMessage(stringResource(R.string.dues_saved))
+                vm.showMessage(context.getString(R.string.dues_saved))
             }
         }
     )
@@ -66,12 +71,13 @@ fun DuesScreen(vm: MyStockViewModel) {
         AdjustDueDialog(party = party, onDismiss = { adjusting = null }, onAdjust = { delta ->
             vm.adjustDueParty(party, delta) {
                 adjusting = null
-                vm.showMessage(stringResource(R.string.dues_saved))
+                vm.showMessage(context.getString(R.string.dues_saved))
             }
         })
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun MetricBox(label: String, value: String, modifier: Modifier = Modifier) {
     MyStockCard(modifier = modifier) {
@@ -80,6 +86,7 @@ private fun MetricBox(label: String, value: String, modifier: Modifier = Modifie
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun AddPartyDialog(
     onDismiss: () -> Unit,
@@ -113,6 +120,7 @@ private fun AddPartyDialog(
     )
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun AdjustDueDialog(party: DuePartyEntity, onDismiss: () -> Unit, onAdjust: (Long) -> Unit) {
     var amount by remember { mutableStateOf("") }

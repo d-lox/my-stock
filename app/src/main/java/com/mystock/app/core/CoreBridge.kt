@@ -43,4 +43,10 @@ object CoreBridge {
                 availableBundles, availableLoose, multiplier, deltaBundles, deltaUnits, allowNegative
             )
         }
+
+    fun isFastMover(outgoingUnits: Int, threshold: Int = 10): Boolean =
+        CoreMathEngine.isFastMover(outgoingUnits, threshold)
+
+    fun isDeadStock(daysSinceLastMove: Int, deadStockDays: Int): Boolean =
+        CoreMathEngine.isDeadStock(daysSinceLastMove, deadStockDays)
 }

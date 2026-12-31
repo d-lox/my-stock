@@ -1,5 +1,10 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -10,9 +15,6 @@ import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
 import com.mystock.app.core.MoneyFormatter
@@ -24,6 +26,7 @@ import com.mystock.app.ui.components.*
 import com.mystock.app.ui.navigation.AppRoute
 import com.mystock.app.viewmodel.MyStockViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun InventoryScreen(vm: MyStockViewModel) {
@@ -60,7 +63,7 @@ fun InventoryScreen(vm: MyStockViewModel) {
                 actions = {
                     IconButton(onClick = {
                         vm.buildShortageText(stringResource(R.string.inventory_share_shortage_title)) { text ->
-                            if (text.isBlank()) vm.showMessage(stringResource(R.string.inventory_no_shortages))
+                            if (text.isBlank()) vm.showMessage(context.getString(R.string.inventory_no_shortages))
                             else UiHelpers.shareText(context, stringResource(R.string.inventory_share_shortage_title), text)
                         }
                     }) { Icon(Icons.Default.Share, contentDescription = stringResource(R.string.inventory_export_shortage)) }
@@ -139,7 +142,7 @@ fun InventoryScreen(vm: MyStockViewModel) {
             message = stringResource(R.string.dialog_delete_message),
             onConfirm = {
                 vm.deleteProduct(item.product, stringResource(R.string.inventory_pin_required)) {
-                    vm.showMessage(stringResource(R.string.settings_saved))
+                    vm.showMessage(context.getString(R.string.settings_saved))
                 }
             },
             onDismiss = { pendingDelete = null }
@@ -147,6 +150,7 @@ fun InventoryScreen(vm: MyStockViewModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun InventoryItemCard(
     item: StockSummary,

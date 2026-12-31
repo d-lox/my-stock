@@ -1,12 +1,14 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.mystock.app.BuildConfig
@@ -20,8 +22,10 @@ import com.mystock.app.ui.navigation.AppRoute
 import com.mystock.app.viewmodel.MyStockViewModel
 import java.util.UUID
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(vm: MyStockViewModel) {
+    val context = LocalContext.current
     val lang by vm.language.collectAsState()
     val theme by vm.themeMode.collectAsState()
     val deadDays by vm.deadStockDays.collectAsState()
@@ -52,7 +56,7 @@ fun SettingsScreen(vm: MyStockViewModel) {
             SecondaryButton(stringResource(R.string.save), onClick = {
                 val days = deadDaysInput.toIntOrNull() ?: 60
                 vm.setDeadStockDays(days)
-                vm.showMessage(stringResource(R.string.settings_saved))
+                vm.showMessage(context.getString(R.string.settings_saved))
             })
             Spacer(Modifier.height(6.dp))
             Text(stringResource(R.string.settings_currency_note), style = MaterialTheme.typography.bodySmall,
@@ -82,6 +86,7 @@ fun SettingsScreen(vm: MyStockViewModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun SettingsRow(label: String, onClick: () -> Unit) {
     TextButton(onClick = onClick, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
@@ -89,8 +94,10 @@ private fun SettingsRow(label: String, onClick: () -> Unit) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LocationsManagerScreen(vm: MyStockViewModel) {
+    val context = LocalContext.current
     val saved by vm.locations.collectAsState()
     var locations by remember(saved) { mutableStateOf(saved) }
     var newName by remember { mutableStateOf("") }
@@ -141,11 +148,11 @@ fun LocationsManagerScreen(vm: MyStockViewModel) {
             PrimaryButton(stringResource(R.string.save), onClick = {
                 if (locations.any { it.isActive }) {
                     vm.saveLocations(locations.mapIndexed { i, l -> l.copy(businessId = vm.businessId.value, sortOrder = i) }) {
-                        vm.showMessage(stringResource(R.string.settings_saved))
+                        vm.showMessage(context.getString(R.string.settings_saved))
                         vm.back()
                     }
                 } else {
-                    vm.showMessage(stringResource(R.string.location_at_least_one))
+                    vm.showMessage(context.getString(R.string.location_at_least_one))
                 }
             })
         }
@@ -173,6 +180,7 @@ private fun <T> swap(list: List<T>, i: Int, j: Int): List<T> = list.toMutableLis
     val tmp = it[i]; it[i] = it[j]; it[j] = tmp
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ComingSoonScreen(vm: MyStockViewModel) {
     val interests by vm.featureInterests.collectAsState()
@@ -211,8 +219,10 @@ fun ComingSoonScreen(vm: MyStockViewModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ChangePinScreen(vm: MyStockViewModel) {
+    val context = LocalContext.current
     var current by remember { mutableStateOf("") }
     var newPin by remember { mutableStateOf("") }
     var confirm by remember { mutableStateOf("") }
@@ -231,8 +241,8 @@ fun ChangePinScreen(vm: MyStockViewModel) {
             if (error != null) Text(error!!, color = MaterialTheme.colorScheme.error)
             PrimaryButton(stringResource(R.string.save), onClick = {
                 error = when {
-                    !SecurityUtils.isValidPin(newPin) -> stringResource(R.string.pin_length_error)
-                    newPin != confirm -> stringResource(R.string.pin_mismatch)
+                    !SecurityUtils.isValidPin(newPin) -> context.getString(R.string.pin_length_error)
+                    newPin != confirm -> context.getString(R.string.pin_mismatch)
                     else -> null
                 }
                 if (error == null) verifying = true
@@ -248,7 +258,7 @@ fun ChangePinScreen(vm: MyStockViewModel) {
                     if (valid) {
                         verifying = false
                         vm.changeOwnerPin(newPin) {
-                            vm.showMessage(stringResource(R.string.pin_changed))
+                            vm.showMessage(context.getString(R.string.pin_changed))
                             vm.back()
                         }
                     }

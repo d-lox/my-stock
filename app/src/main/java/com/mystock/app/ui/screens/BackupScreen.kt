@@ -1,5 +1,8 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.*
@@ -7,8 +10,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
 import com.mystock.app.ui.UiHelpers
@@ -16,6 +17,7 @@ import com.mystock.app.ui.components.*
 import com.mystock.app.viewmodel.MyStockViewModel
 import java.io.File
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BackupScreen(vm: MyStockViewModel) {
     val context = LocalContext.current
@@ -25,8 +27,8 @@ fun BackupScreen(vm: MyStockViewModel) {
             vm.exportSnapshotJson { json ->
                 runCatching {
                     context.contentResolver.openOutputStream(uri)?.use { it.write(json.toByteArray(Charsets.UTF_8)) }
-                    vm.showMessage(stringResource(R.string.settings_saved))
-                }.onFailure { vm.showMessage(stringResource(R.string.error_generic)) }
+                    vm.showMessage(context.getString(R.string.settings_saved))
+                }.onFailure { vm.showMessage(context.getString(R.string.error_generic)) }
             }
         }
     }
@@ -35,8 +37,8 @@ fun BackupScreen(vm: MyStockViewModel) {
             vm.exportInventoryCsv { csv ->
                 runCatching {
                     context.contentResolver.openOutputStream(uri)?.use { it.write(csv.toByteArray(Charsets.UTF_8)) }
-                    vm.showMessage(stringResource(R.string.settings_saved))
-                }.onFailure { vm.showMessage(stringResource(R.string.error_generic)) }
+                    vm.showMessage(context.getString(R.string.settings_saved))
+                }.onFailure { vm.showMessage(context.getString(R.string.error_generic)) }
             }
         }
     }
@@ -46,15 +48,15 @@ fun BackupScreen(vm: MyStockViewModel) {
                 context.contentResolver.openInputStream(uri)?.use { it.readBytes().toString(Charsets.UTF_8) }
             }.getOrNull()
             if (content.isNullOrBlank()) {
-                vm.showMessage(stringResource(R.string.backup_import_error))
+                vm.showMessage(context.getString(R.string.backup_import_error))
             } else {
                 vm.requestPin(stringResource(R.string.backup_pin_required)) {
                     vm.importSnapshotJson(content) { result ->
                         when (result) {
                             is com.mystock.app.data.repository.BackupImportResult.Success ->
-                                vm.showMessage(stringResource(R.string.backup_import_success))
+                                vm.showMessage(context.getString(R.string.backup_import_success))
                             is com.mystock.app.data.repository.BackupImportResult.Failure ->
-                                vm.showMessage(stringResource(R.string.backup_import_error))
+                                vm.showMessage(context.getString(R.string.backup_import_error))
                         }
                     }
                 }
@@ -93,7 +95,7 @@ fun BackupScreen(vm: MyStockViewModel) {
                 })
                 Spacer(Modifier.height(8.dp))
                 SecondaryButton(stringResource(R.string.backup_local), onClick = {
-                    vm.createLocalBackup { vm.showMessage(stringResource(R.string.backup_local_saved)) }
+                    vm.createLocalBackup { vm.showMessage(context.getString(R.string.backup_local_saved)) }
                 })
             }
             MyStockCard {

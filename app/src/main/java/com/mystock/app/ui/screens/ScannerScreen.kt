@@ -1,5 +1,11 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.activity.compose.rememberLauncherForActivityResult
 import android.Manifest
 import android.content.pm.PackageManager
 import android.media.AudioManager
@@ -8,7 +14,6 @@ import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.view.ViewGroup
-import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.camera.core.Camera
 import androidx.camera.core.CameraSelector
@@ -26,11 +31,8 @@ import androidx.compose.material.icons.filled.FlashlightOn
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLifecycleOwner
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
@@ -46,6 +48,7 @@ import com.mystock.app.viewmodel.MyStockViewModel
 import kotlinx.coroutines.launch
 import java.util.concurrent.Executors
 
+@OptIn(ExperimentalMaterial3Api::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ScannerScreen(vm: MyStockViewModel) {
@@ -237,7 +240,7 @@ fun ScannerScreen(vm: MyStockViewModel) {
                             vm.bindCodeToExistingProduct(selectedBindProduct, code, asQr = false) {
                                 unknownCode = null
                                 bindExisting = false
-                                vm.showMessage(stringResource(R.string.scanner_bind_success))
+                                vm.showMessage(context.getString(R.string.scanner_bind_success))
                             }
                         }
                     })
@@ -313,7 +316,7 @@ fun ScannerScreen(vm: MyStockViewModel) {
                     val p = scannedProduct
                     if (p != null) {
                         vm.unrollBundle(p.id, selectedLocation, unrollBundles, null) { ok ->
-                            vm.showMessage(stringResource(if (ok) R.string.unroll_success else R.string.error_generic))
+                            vm.showMessage(context.getString(if (ok) R.string.unroll_success else R.string.error_generic))
                         }
                     }
                     unrollDialog = false

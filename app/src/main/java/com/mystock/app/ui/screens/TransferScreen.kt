@@ -1,11 +1,14 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
 import com.mystock.app.core.CoreBridge
@@ -14,8 +17,10 @@ import com.mystock.app.ui.components.*
 import com.mystock.app.viewmodel.MyStockViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TransferScreen(vm: MyStockViewModel, initialProductId: String?, initialFromLocationId: String?) {
+    val context = LocalContext.current
     val products by vm.products.collectAsState()
     val locations by vm.locations.collectAsState()
     val balances by vm.balanceRows.collectAsState()
@@ -46,7 +51,7 @@ fun TransferScreen(vm: MyStockViewModel, initialProductId: String?, initialFromL
 
     fun submit(pinVerified: Boolean) {
         if (fromId == toId) {
-            error = stringResource(R.string.transfer_same_location)
+            error = context.getString(R.string.transfer_same_location)
             return
         }
         vm.transferStock(
@@ -60,10 +65,10 @@ fun TransferScreen(vm: MyStockViewModel, initialProductId: String?, initialFromL
             pinVerified = pinVerified
         ) { ok ->
             if (ok) {
-                vm.showMessage(stringResource(R.string.transfer_success))
+                vm.showMessage(context.getString(R.string.transfer_success))
                 vm.back()
             } else {
-                error = stringResource(R.string.transfer_insufficient)
+                error = context.getString(R.string.transfer_insufficient)
             }
         }
     }
@@ -124,6 +129,7 @@ fun TransferScreen(vm: MyStockViewModel, initialProductId: String?, initialFromL
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ListPicker(label: String, options: List<Pair<String, String>>, selected: String, onSelect: (String) -> Unit) {

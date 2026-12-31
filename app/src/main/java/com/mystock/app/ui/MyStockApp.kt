@@ -1,5 +1,10 @@
 package com.mystock.app.ui
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.padding
@@ -12,12 +17,7 @@ import androidx.compose.material.icons.filled.PriceCheck
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
 import com.mystock.app.R
 import com.mystock.app.data.repository.BackupImportResult
 import com.mystock.app.ui.components.PinPromptDialog
@@ -28,6 +28,7 @@ import com.mystock.app.ui.theme.MyStockTheme
 import com.mystock.app.viewmodel.MyStockViewModel
 import kotlinx.coroutines.launch
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun MyStockApp(vm: MyStockViewModel) {
     val theme by vm.themeMode.collectAsState()
@@ -50,12 +51,12 @@ fun MyStockApp(vm: MyStockViewModel) {
                 vm.importSnapshotJson(content) { result ->
                     when (result) {
                         is BackupImportResult.Success -> {
-                            vm.repository.finishOnboarding()
+                            vm.finishOnboarding()
                             vm.resetTo(AppRoute.Home)
-                            vm.showMessage(stringResource(R.string.backup_import_success))
+                            vm.showMessage(context.getString(R.string.backup_import_success))
                         }
                         is BackupImportResult.Failure ->
-                            vm.showMessage(stringResource(R.string.backup_import_error))
+                            vm.showMessage(context.getString(R.string.backup_import_error))
                     }
                 }
             }

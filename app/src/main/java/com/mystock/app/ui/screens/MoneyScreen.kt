@@ -1,11 +1,14 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
@@ -16,8 +19,10 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun MoneyScreen(vm: MyStockViewModel) {
+    val context = LocalContext.current
     val entries by vm.moneyEntries.collectAsState()
     var channel by remember { mutableStateOf("CASH") }
     var direction by remember { mutableStateOf("IN") }
@@ -56,12 +61,12 @@ fun MoneyScreen(vm: MyStockViewModel) {
                 PrimaryButton(stringResource(R.string.money_add_entry), onClick = {
                     val paise = MoneyFormatter.parseRupeesToPaise(amount)
                     if (paise == null) {
-                        vm.showMessage(stringResource(R.string.money_invalid_amount))
+                        vm.showMessage(context.getString(R.string.money_invalid_amount))
                     } else {
                         vm.addMoneyEntry(channel, direction, paise, note.takeIf { it.isNotBlank() }) {
                             amount = ""
                             note = ""
-                            vm.showMessage(stringResource(R.string.money_saved))
+                            vm.showMessage(context.getString(R.string.money_saved))
                         }
                     }
                 })
@@ -87,6 +92,7 @@ fun MoneyScreen(vm: MyStockViewModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun MetricCard(label: String, value: String, modifier: Modifier = Modifier) {
     MyStockCard(modifier = modifier) {

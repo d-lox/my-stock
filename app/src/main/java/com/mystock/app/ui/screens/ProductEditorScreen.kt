@@ -1,7 +1,12 @@
 package com.mystock.app.ui.screens
 
-import android.graphics.BitmapFactory
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.activity.compose.rememberLauncherForActivityResult
+import android.graphics.BitmapFactory
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
@@ -9,10 +14,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import com.mystock.app.R
@@ -23,6 +25,7 @@ import com.mystock.app.viewmodel.MyStockViewModel
 import kotlinx.coroutines.flow.first
 import java.io.File
 
+@OptIn(ExperimentalMaterial3Api::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ProductEditorScreen(vm: MyStockViewModel, productId: String?, barcode: String?, qrPayload: String?) {
@@ -194,8 +197,8 @@ fun ProductEditorScreen(vm: MyStockViewModel, productId: String?, barcode: Strin
             PrimaryButton(stringResource(R.string.product_save), onClick = {
                 val mult = multiplier.toIntOrNull() ?: 0
                 error = when {
-                    name.isBlank() -> stringResource(R.string.product_required_name)
-                    mult < 1 -> stringResource(R.string.product_invalid_multiplier)
+                    name.isBlank() -> context.getString(R.string.product_required_name)
+                    mult < 1 -> context.getString(R.string.product_invalid_multiplier)
                     else -> null
                 }
                 if (error == null) {
@@ -216,7 +219,7 @@ fun ProductEditorScreen(vm: MyStockViewModel, productId: String?, barcode: Strin
                         sealedBundles = sealed.toIntOrNull() ?: 0,
                         looseUnits = loose.toIntOrNull() ?: 0,
                         rolledState = rolledState,
-                        onSaved = { vm.back(); vm.showMessage(stringResource(R.string.settings_saved)) }
+                        onSaved = { vm.back(); vm.showMessage(context.getString(R.string.settings_saved)) }
                     )
                 }
             })
@@ -234,7 +237,7 @@ fun ProductEditorScreen(vm: MyStockViewModel, productId: String?, barcode: Strin
                 TextButton(onClick = {
                     if (newCategory.isNotBlank()) {
                         vm.addCategory(newCategory) {
-                            vm.showMessage(stringResource(R.string.settings_saved))
+                            vm.showMessage(context.getString(R.string.settings_saved))
                         }
                         showCategoryDialog = false
                         newCategory = ""

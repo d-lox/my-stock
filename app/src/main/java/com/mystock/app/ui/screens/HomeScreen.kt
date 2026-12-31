@@ -1,5 +1,9 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -12,9 +16,7 @@ import androidx.compose.material.icons.filled.WarningAmber
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
 import com.mystock.app.data.model.LocationStockOverview
@@ -24,6 +26,7 @@ import com.mystock.app.ui.navigation.AppRoute
 import com.mystock.app.ui.theme.StatusLow
 import com.mystock.app.viewmodel.MyStockViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(vm: MyStockViewModel) {
     val overviews = vm.locationOverviews.collectAsState().value
@@ -77,6 +80,7 @@ fun HomeScreen(vm: MyStockViewModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun QuickAction(icon: ImageVector, label: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Surface(
@@ -96,6 +100,7 @@ private fun QuickAction(icon: ImageVector, label: String, modifier: Modifier = M
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun LocationCard(overview: LocationStockOverview, onClick: () -> Unit) {
     MyStockCard(onClick = onClick) {

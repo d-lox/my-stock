@@ -1,12 +1,15 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
 import com.mystock.app.data.model.MovementFilter
@@ -17,18 +20,23 @@ import java.util.Date
 import java.util.Locale
 
 @Composable
-private fun movementLabel(type: String): String = when (type) {
-    "OPENING" -> stringResource(R.string.movement_opening)
-    "PURCHASE" -> stringResource(R.string.movement_purchase)
-    "TRANSFER" -> stringResource(R.string.movement_transfer)
-    "SALE_ADJ" -> stringResource(R.string.movement_sale_adj)
-    "UNROLL_BUNDLE" -> stringResource(R.string.movement_unroll)
-    "MANUAL_OVERRIDE" -> stringResource(R.string.movement_override)
-    else -> stringResource(R.string.movement_audit_fix)
+private fun movementLabel(type: String): String {
+    val context = LocalContext.current
+    return when (type) {
+        "OPENING" -> context.getString(R.string.movement_opening)
+        "PURCHASE" -> context.getString(R.string.movement_purchase)
+        "TRANSFER" -> context.getString(R.string.movement_transfer)
+        "SALE_ADJ" -> context.getString(R.string.movement_sale_adj)
+        "UNROLL_BUNDLE" -> context.getString(R.string.movement_unroll)
+        "MANUAL_OVERRIDE" -> context.getString(R.string.movement_override)
+        else -> context.getString(R.string.movement_audit_fix)
+    }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AuditLogScreen(vm: MyStockViewModel) {
+    val context = LocalContext.current
     val movements by vm.movements.collectAsState()
     var filter by remember { mutableStateOf(MovementFilter.ALL) }
     val visible = movements.filter { filter == MovementFilter.ALL || it.movementType == filter.name }

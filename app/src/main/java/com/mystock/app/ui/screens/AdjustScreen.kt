@@ -1,11 +1,14 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
 import com.mystock.app.core.CoreBridge
@@ -14,8 +17,10 @@ import com.mystock.app.ui.components.*
 import com.mystock.app.viewmodel.MyStockViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun StockAdjustScreen(vm: MyStockViewModel, productId: String, locationId: String, rolledState: String) {
+    val context = LocalContext.current
     val product = vm.products.collectAsState().value.find { it.id == productId }
     val balance = vm.balanceRows.collectAsState().value.firstOrNull {
         it.productId == productId && it.locationId == locationId && it.rolledState == rolledState
@@ -45,10 +50,10 @@ fun StockAdjustScreen(vm: MyStockViewModel, productId: String, locationId: Strin
             zeroOut = zeroOut
         ) { ok ->
             if (ok) {
-                vm.showMessage(stringResource(R.string.settings_saved))
+                vm.showMessage(context.getString(R.string.settings_saved))
                 vm.back()
             } else {
-                vm.showMessage(stringResource(R.string.error_generic))
+                vm.showMessage(context.getString(R.string.error_generic))
             }
         }
     }

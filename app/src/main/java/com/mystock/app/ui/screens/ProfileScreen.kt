@@ -1,7 +1,12 @@
 package com.mystock.app.ui.screens
 
-import android.graphics.BitmapFactory
+import androidx.compose.ui.Modifier
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.activity.compose.rememberLauncherForActivityResult
+import android.graphics.BitmapFactory
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
@@ -10,10 +15,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.mystock.app.R
 import com.mystock.app.ui.UiHelpers
@@ -21,6 +23,7 @@ import com.mystock.app.ui.components.*
 import com.mystock.app.viewmodel.MyStockViewModel
 import java.io.File
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ShopProfileScreen(vm: MyStockViewModel) {
     val context = LocalContext.current
@@ -86,7 +89,7 @@ fun ShopProfileScreen(vm: MyStockViewModel) {
             PrimaryButton(stringResource(R.string.save), onClick = {
                 if (displayName.isNotBlank()) {
                     vm.saveShopProfile(displayName, tagline, phone, email, address, logoUri) {
-                        vm.showMessage(stringResource(R.string.profile_saved))
+                        vm.showMessage(context.getString(R.string.profile_saved))
                     }
                 }
             })

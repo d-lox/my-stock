@@ -253,7 +253,7 @@ interface StockDao {
         val code = CoreBridge.validateTransfer(
             source.sealedBundles, source.looseUnits, multiplier, absBundles, absUnits, pinVerified
         )
-        if (code != CoreBridge.TRANSFER_OK) return false
+        if (code != com.mystock.app.core.CoreBridge.TRANSFER_OK) return false
 
         val requestedTotal = CoreBridge.totalUnits(multiplier, absBundles, absUnits)
         val sourceTotal = CoreBridge.totalUnits(multiplier, source.sealedBundles, source.looseUnits)
@@ -413,8 +413,8 @@ interface StockDao {
                     productId = productId,
                     fromLocationId = locationId,
                     movementType = "MANUAL_OVERRIDE",
-                    deltaBundles = -existing?.sealedBundles ?: 0,
-                    deltaUnits = -existing?.looseUnits ?: 0,
+                    deltaBundles = -(existing?.sealedBundles ?: 0),
+                    deltaUnits = -(existing?.looseUnits ?: 0),
                     actorLabel = actorLabel,
                     note = note ?: "Zero out",
                     pinVerified = true,
@@ -429,7 +429,7 @@ interface StockDao {
         if (signedTotal < 0) {
             val requested = -signedTotal
             val code = CoreBridge.validateTransfer(0, currentTotal, 1, 0, requested, pinVerified)
-            if (code != CoreBridge.TRANSFER_OK) return false
+            if (code != com.mystock.app.core.CoreBridge.TRANSFER_OK) return false
         }
         val nextTotal = maxOf(0, currentTotal + signedTotal)
         val (nextBundles, nextLoose) = CoreBridge.decomposeUnits(nextTotal, multiplier)

@@ -1,5 +1,7 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -14,10 +16,8 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -30,8 +30,10 @@ import com.mystock.app.ui.theme.SlateBlue
 import com.mystock.app.viewmodel.MyStockViewModel
 import java.util.UUID
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LanguageScreen(vm: MyStockViewModel) {
+    val context = LocalContext.current
     var selected by remember { mutableStateOf(vm.language.value) }
     Column(
         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
@@ -78,8 +80,10 @@ fun LanguageScreen(vm: MyStockViewModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AccountSetupScreen(vm: MyStockViewModel, onRestoreBackup: () -> Unit) {
+    val context = LocalContext.current
     var phone by remember { mutableStateOf("") }
     var pin by remember { mutableStateOf("") }
     var confirm by remember { mutableStateOf("") }
@@ -115,9 +119,9 @@ fun AccountSetupScreen(vm: MyStockViewModel, onRestoreBackup: () -> Unit) {
         SecondaryButton(stringResource(R.string.restore_backup_onboarding), onClick = onRestoreBackup)
         PrimaryButton(stringResource(R.string.account_create), onClick = {
             error = when {
-                phone.length != 10 -> stringResource(R.string.phone_error)
-                !SecurityUtils.isValidPin(pin) -> stringResource(R.string.pin_length_error)
-                pin != confirm -> stringResource(R.string.pin_mismatch)
+                phone.length != 10 -> context.getString(R.string.phone_error)
+                !SecurityUtils.isValidPin(pin) -> context.getString(R.string.pin_length_error)
+                pin != confirm -> context.getString(R.string.pin_mismatch)
                 else -> null
             }
             if (error == null) {
@@ -127,6 +131,7 @@ fun AccountSetupScreen(vm: MyStockViewModel, onRestoreBackup: () -> Unit) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BusinessSetupScreen(vm: MyStockViewModel) {
     var name by remember { mutableStateOf("") }
@@ -183,6 +188,7 @@ fun BusinessSetupScreen(vm: MyStockViewModel) {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LocationSetupScreen(vm: MyStockViewModel) {
     val initialShops = listOf(

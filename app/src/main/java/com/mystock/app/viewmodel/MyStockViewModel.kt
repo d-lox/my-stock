@@ -7,7 +7,10 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.mystock.app.data.db.*
 import com.mystock.app.data.model.*
+import com.mystock.app.data.repository.BackupImportResult
+import com.mystock.app.data.repository.MovementTypes
 import com.mystock.app.data.repository.PrefKeys
+import com.mystock.app.data.repository.RolledStates
 import com.mystock.app.data.repository.StockRepository
 import com.mystock.app.ui.navigation.AppRoute
 import kotlinx.coroutines.flow.*
@@ -54,7 +57,7 @@ class MyStockViewModel(application: Application) : AndroidViewModel(application)
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
     val balanceRows = businessId.flatMapLatest { repository.observeBalanceRows(it) }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
-    val movements = businessId.flatMapLatest { repository.observeMovementRows(it) }
+    val movements = businessId.flatMapLatest { repository.observeMovements(it) }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
     val stockSummaries = businessId.flatMapLatest { repository.observeStockSummaries(it) }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
@@ -106,6 +109,10 @@ class MyStockViewModel(application: Application) : AndroidViewModel(application)
 
     fun showMessage(text: String) {
         _messages.tryEmit(text)
+    }
+
+    fun finishOnboarding() {
+        viewModelScope.launch { repository.finishOnboarding() }
     }
 
     fun setLanguage(code: String) {
