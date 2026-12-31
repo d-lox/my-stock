@@ -1,27 +1,28 @@
 package com.mystock.app
 
 import android.app.Application
-import android.os.Handler
-import android.os.Looper
-import androidx.appcompat.app.AppCompatDelegate
-import androidx.core.os.LocaleListCompat
-import com.mystock.app.data.db.MyStockDatabase
-import kotlinx.coroutines.runBlocking
+import android.content.Intent
+import android.os.Process
+import java.io.File
 
 class MyStockApplication : Application() {
     override fun onCreate() {
         super.onCreate()
-        // Keep locales synchronized with the app_prefs selection on cold start.
-        Thread {
-            val saved = runCatching {
-                runBlocking { MyStockDatabase.getInstance(this@MyStockApplication).prefsDao().getAllPrefs() }
-                    .firstOrNull { it.key == "language" }?.value ?: "hi"
-            }.getOrDefault("hi")
-            Handler(Looper.getMainLooper()).post {
-                runCatching {
-                    AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(saved))
-                }
+        Thread.setDefaultUncaughtExceptionHandler { thread, throwable ->
+            val report = buildString {
+                append("MyStock crash on ").append(thread.name).append('\n')
+                append(throwable.stackTraceToString())
             }
-        }.start()
+            runCatching {
+                File(filesDir, "crash_log.txt").writeText(report)
+                val intent = Intent(this, MainActivity::class.java).apply {
+                    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+                    putExtra(MainActivity.EXTRA_CRASH_REPORT, report)
+                }
+                startActivity(intent)
+            }
+            Process.killProcess(Process.myPid())
+            kotlin.system.exitProcess(10)
+        }
     }
 }

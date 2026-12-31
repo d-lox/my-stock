@@ -353,4 +353,7 @@
     <string name="share_via">Share via</string>
     <string name="permission_denied">Permission denied</string>
     <string name="no_app_to_share">No app available to share this content</string>
+    <string name="crash_title">MyStock needs attention</string>
+    <string name="crash_desc">An unexpected error occurred. Please share this report with the developer so it can be fixed quickly.</string>
+    <string name="crash_share">Share error report</string>
 </resources>

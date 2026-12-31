@@ -353,4 +353,7 @@
     <string name="share_via">इससे साझा करें</string>
     <string name="permission_denied">अनुमति मिली नहीं</string>
     <string name="no_app_to_share">साझा करने के लिए कोई ऐप उपलब्ध नहीं</string>
+    <string name="crash_title">MyStock में ध्यान देने की आवश्यकता है</string>
+    <string name="crash_desc">एक अनपेक्षित त्रुटि हुई। कृपया इस रिपोर्ट को डेवलपर को साझा करें ताकि इसे जल्द ठीक किया जा सके।</string>
+    <string name="crash_share">त्रुटि रिपोर्ट साझा करें</string>
 </resources>

@@ -7,7 +7,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountBalanceWallet
 import androidx.compose.material.icons.filled.Home
@@ -30,7 +30,11 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun MyStockApp(vm: MyStockViewModel) {
+fun MyStockApp(vm: MyStockViewModel, crashReport: String? = null) {
+    if (crashReport != null) {
+        CrashReportScreen(crashReport)
+        return
+    }
     val theme by vm.themeMode.collectAsState()
     val stack by vm.navStack.collectAsState()
     val route = stack.lastOrNull() ?: AppRoute.Language
@@ -130,6 +134,31 @@ fun MyStockApp(vm: MyStockViewModel) {
                     vm.verifyPinAsync(pin) { valid -> result(valid) }
                 }
             )
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun CrashReportScreen(report: String) {
+    val context = LocalContext.current
+    Scaffold(topBar = { TopAppBar(title = { Text(stringResource(R.string.crash_title)) }) }) { padding ->
+        Column(
+            modifier = Modifier.padding(padding).padding(16.dp).verticalScroll(androidx.compose.foundation.rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Text(stringResource(R.string.crash_desc), style = MaterialTheme.typography.bodyMedium)
+            Surface(
+                shape = androidx.compose.foundation.shape.RoundedCornerShape(8.dp),
+                color = MaterialTheme.colorScheme.surfaceVariant,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(report, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(12.dp))
+            }
+            Button(
+                onClick = { UiHelpers.shareText(context, "MyStock error report", report) },
+                modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)
+            ) { Text(stringResource(R.string.crash_share)) }
         }
     }
 }

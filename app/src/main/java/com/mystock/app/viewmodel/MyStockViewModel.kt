@@ -119,7 +119,7 @@ class MyStockViewModel(application: Application) : AndroidViewModel(application)
     fun setLanguage(code: String) {
         language.value = code
         viewModelScope.launch { repository.setPref(PrefKeys.LANGUAGE, code) }
-        AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(code))
+        runCatching { AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(code)) }
     }
 
     fun setThemeMode(mode: ThemeMode) {
@@ -155,7 +155,7 @@ class MyStockViewModel(application: Application) : AndroidViewModel(application)
     fun createAccount(phone: String, pin: String, onDone: () -> Unit) {
         viewModelScope.launch {
             repository.createOwnerAccount(phone, pin)
-            AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(language.value))
+            runCatching { AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(language.value)) }
             onDone()
             navigate(AppRoute.BusinessSetup)
         }
