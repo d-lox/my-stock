@@ -53,7 +53,7 @@ def validate_room_schema(path: Path) -> list[str]:
     for name, entity in tables.items():
         if name not in EXPECTED_COLUMNS:
             continue
-        columns = {c.get("name") for c in entity.get("fields", [])}
+        columns = {c.get("columnName") or c.get("fieldPath") or c.get("name") for c in entity.get("fields", [])}
         missing_cols = EXPECTED_COLUMNS[name] - columns
         if missing_cols:
             errors.append(f"{path}: table {name} missing columns: {sorted(missing_cols)}")
