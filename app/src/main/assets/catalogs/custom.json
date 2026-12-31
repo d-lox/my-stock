@@ -1,0 +1,71 @@
+{
+  "shopType": "CUSTOM",
+  "categories": [
+    {
+      "name": "Cyber Cafe Essentials",
+      "items": [
+        {
+          "name": "Printing Paper A4 70 GSM (Ream)",
+          "baseUnit": "ream",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 5,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Ink Cartridge Black",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 5,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Laminating Pouch A4",
+          "baseUnit": "pack",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "USB Cable Type A to B",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Blank CD/DVD",
+          "baseUnit": "piece",
+          "bundleUnitName": "spindle",
+          "bundleMultiplier": 50,
+          "minStockAlert": 50,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "General Counter Items",
+      "items": [
+        {
+          "name": "Counter Receipt Roll",
+          "baseUnit": "roll",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Pen (Blue)",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        }
+      ]
+    }
+  ]
+}

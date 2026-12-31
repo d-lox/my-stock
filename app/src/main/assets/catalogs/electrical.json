@@ -1,0 +1,137 @@
+{
+  "shopType": "ELECTRICAL",
+  "categories": [
+    {
+      "name": "Wires & Cables",
+      "items": [
+        {
+          "name": "FR Copper Wire 1.5 sq mm (90 m)",
+          "baseUnit": "roll",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "FR Copper Wire 2.5 sq mm (90 m)",
+          "baseUnit": "roll",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "FR Copper Wire 4 sq mm (90 m)",
+          "baseUnit": "roll",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 5,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Switches & Sockets",
+      "items": [
+        {
+          "name": "Modular Switch 6A White",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 20,
+          "minStockAlert": 40,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Modular Socket 6A White",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 20,
+          "minStockAlert": 40,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Modular Switch 16A",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Bell Push Switch",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Lights & Fittings",
+      "items": [
+        {
+          "name": "LED Bulb 9W",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "LED Tube Light 18W",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "LED Flood Light 50W",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 4,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Ceiling Fan 1200 mm",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 1,
+          "minStockAlert": 3,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Tools & Hardware",
+      "items": [
+        {
+          "name": "MCB 16A Single Pole",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 12,
+          "minStockAlert": 12,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Insulation Tape",
+          "baseUnit": "roll",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Screwdriver Set",
+          "baseUnit": "set",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 5,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        }
+      ]
+    }
+  ]
+}

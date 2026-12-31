@@ -1,0 +1,108 @@
+{
+  "shopType": "SPORTS",
+  "categories": [
+    {
+      "name": "Cricket",
+      "items": [
+        {
+          "name": "Cricket Bat English Willow",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 4,
+          "minStockAlert": 4,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Cricket Ball Leather",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 6,
+          "minStockAlert": 12,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Batting Gloves",
+          "baseUnit": "pair",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 6,
+          "minStockAlert": 6,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Cricket Pads",
+          "baseUnit": "pair",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 4,
+          "minStockAlert": 4,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Football & Volleyball",
+      "items": [
+        {
+          "name": "Football Size 5",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Volleyball Size 4",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Goalkeeper Gloves",
+          "baseUnit": "pair",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 6,
+          "minStockAlert": 6,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Fitness & Accessories",
+      "items": [
+        {
+          "name": "Skipping Rope",
+          "baseUnit": "piece",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Yoga Mat",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 5,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Dumbbell Pair 5 kg",
+          "baseUnit": "pair",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 2,
+          "minStockAlert": 4,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Water Bottle 1 L",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 12,
+          "minStockAlert": 12,
+          "rolledState": "NONE"
+        }
+      ]
+    }
+  ]
+}

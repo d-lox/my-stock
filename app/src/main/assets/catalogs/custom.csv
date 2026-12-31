@@ -1,0 +1,8 @@
+shop_type,category,item,base_unit,bundle_unit,bundle_multiplier,min_stock_alert,rolled_state
+CUSTOM,Cyber Cafe Essentials,Printing Paper A4 70 GSM (Ream),ream,carton,5,5,NONE
+CUSTOM,Cyber Cafe Essentials,Ink Cartridge Black,piece,box,5,5,NONE
+CUSTOM,Cyber Cafe Essentials,Laminating Pouch A4,pack,box,10,10,NONE
+CUSTOM,Cyber Cafe Essentials,USB Cable Type A to B,piece,box,10,10,NONE
+CUSTOM,Cyber Cafe Essentials,Blank CD/DVD,piece,spindle,50,50,NONE
+CUSTOM,General Counter Items,Counter Receipt Roll,roll,box,10,10,NONE
+CUSTOM,General Counter Items,Pen (Blue),piece,box,10,20,NONE

@@ -1,0 +1,169 @@
+{
+  "shopType": "KIRANA",
+  "categories": [
+    {
+      "name": "Staples & Grains",
+      "items": [
+        {
+          "name": "Atta 5 kg",
+          "baseUnit": "bag",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 4,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Rice 5 kg",
+          "baseUnit": "bag",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 4,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Toor Dal 1 kg",
+          "baseUnit": "pack",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Sugar 1 kg",
+          "baseUnit": "pack",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Salt 1 kg",
+          "baseUnit": "pack",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Edible Oils & Masala",
+      "items": [
+        {
+          "name": "Sunflower Oil 1 L",
+          "baseUnit": "bottle",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 6,
+          "minStockAlert": 12,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Mustard Oil 1 L",
+          "baseUnit": "bottle",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 6,
+          "minStockAlert": 12,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Turmeric Powder 100 g",
+          "baseUnit": "pack",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Red Chilli Powder 100 g",
+          "baseUnit": "pack",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Garam Masala 100 g",
+          "baseUnit": "pack",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Biscuits, Snacks & Beverages",
+      "items": [
+        {
+          "name": "Tea Biscuit 200 g",
+          "baseUnit": "pack",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Instant Noodles Pack",
+          "baseUnit": "pack",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Tea Powder 250 g",
+          "baseUnit": "pack",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Coffee Powder 100 g",
+          "baseUnit": "jar",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 6,
+          "minStockAlert": 12,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Household & Personal Care",
+      "items": [
+        {
+          "name": "Bath Soap 100 g",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Detergent Powder 1 kg",
+          "baseUnit": "pack",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 6,
+          "minStockAlert": 12,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Toothpaste 100 g",
+          "baseUnit": "tube",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 12,
+          "minStockAlert": 24,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Matchbox",
+          "baseUnit": "box",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 50,
+          "minStockAlert": 50,
+          "rolledState": "NONE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+shop_type,category,item,base_unit,bundle_unit,bundle_multiplier,min_stock_alert,rolled_state
+ELECTRICAL,Wires & Cables,FR Copper Wire 1.5 sq mm (90 m),roll,carton,10,10,NONE
+ELECTRICAL,Wires & Cables,FR Copper Wire 2.5 sq mm (90 m),roll,carton,10,10,NONE
+ELECTRICAL,Wires & Cables,FR Copper Wire 4 sq mm (90 m),roll,carton,5,5,NONE
+ELECTRICAL,Switches & Sockets,Modular Switch 6A White,piece,box,20,40,NONE
+ELECTRICAL,Switches & Sockets,Modular Socket 6A White,piece,box,20,40,NONE
+ELECTRICAL,Switches & Sockets,Modular Switch 16A,piece,box,10,20,NONE
+ELECTRICAL,Switches & Sockets,Bell Push Switch,piece,box,10,10,NONE
+ELECTRICAL,Lights & Fittings,LED Bulb 9W,piece,box,10,20,NONE
+ELECTRICAL,Lights & Fittings,LED Tube Light 18W,piece,carton,10,20,NONE
+ELECTRICAL,Lights & Fittings,LED Flood Light 50W,piece,carton,4,8,NONE
+ELECTRICAL,Lights & Fittings,Ceiling Fan 1200 mm,piece,carton,1,3,NONE
+ELECTRICAL,Tools & Hardware,MCB 16A Single Pole,piece,box,12,12,NONE
+ELECTRICAL,Tools & Hardware,Insulation Tape,roll,box,10,20,NONE
+ELECTRICAL,Tools & Hardware,Screwdriver Set,set,box,5,5,NONE

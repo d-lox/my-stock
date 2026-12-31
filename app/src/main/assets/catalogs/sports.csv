@@ -1,0 +1,12 @@
+shop_type,category,item,base_unit,bundle_unit,bundle_multiplier,min_stock_alert,rolled_state
+SPORTS,Cricket,Cricket Bat English Willow,piece,carton,4,4,NONE
+SPORTS,Cricket,Cricket Ball Leather,piece,box,6,12,NONE
+SPORTS,Cricket,Batting Gloves,pair,carton,6,6,NONE
+SPORTS,Cricket,Cricket Pads,pair,carton,4,4,NONE
+SPORTS,Football & Volleyball,Football Size 5,piece,carton,10,10,NONE
+SPORTS,Football & Volleyball,Volleyball Size 4,piece,carton,10,10,NONE
+SPORTS,Football & Volleyball,Goalkeeper Gloves,pair,box,6,6,NONE
+SPORTS,Fitness & Accessories,Skipping Rope,piece,bundle,10,10,NONE
+SPORTS,Fitness & Accessories,Yoga Mat,piece,carton,5,5,NONE
+SPORTS,Fitness & Accessories,Dumbbell Pair 5 kg,pair,carton,2,4,NONE
+SPORTS,Fitness & Accessories,Water Bottle 1 L,piece,carton,12,12,NONE

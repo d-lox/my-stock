@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal geometric stacked-box / ledger mark for MyStock. -->
+    <!-- Lower carton -->
+    <path
+        android:fillColor="#DCE8F7"
+        android:pathData="M30,55 L54,45 L78,55 L54,65 Z" />
+    <path
+        android:fillColor="#9FBBDC"
+        android:pathData="M30,55 L54,65 L54,80 L30,70 Z" />
+    <path
+        android:fillColor="#BDD2EC"
+        android:pathData="M78,55 L54,65 L54,80 L78,70 Z" />
+    <!-- Upper carton -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,36 L54,27 L74,36 L54,45 Z" />
+    <path
+        android:fillColor="#C8DAF0"
+        android:pathData="M34,36 L54,45 L54,58 L34,49 Z" />
+    <path
+        android:fillColor="#E5EFFA"
+        android:pathData="M74,36 L54,45 L54,58 L74,49 Z" />
+    <!-- Ledger tally hairline -->
+    <path
+        android:fillColor="#1A4B84"
+        android:pathData="M41,52 L50,56 L50,58 L41,54 Z" />
+</vector>

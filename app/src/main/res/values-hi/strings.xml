@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyStock</string>
+    <string name="brand_tagline">मेरा स्टॉक • दुकान और गोदाम</string>
+    <string name="ok">ठीक है</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सहेजें</string>
+    <string name="delete">हटाएँ</string>
+    <string name="edit">संपादित करें</string>
+    <string name="add">जोड़ें</string>
+    <string name="back">वापस</string>
+    <string name="close">बंद करें</string>
+    <string name="search">खोजें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="error_generic">कुछ गड़बड़ हुई। कृपया फिर प्रयास करें।</string>
+    <string name="retry">फिर प्रयास करें</string>
+    <string name="none">कोई नहीं</string>
+    <string name="all">सभी</string>
+    <string name="total">कुल</string>
+    <string name="items">आइटम</string>
+    <string name="units">पीस</string>
+    <string name="bundles">बंडल</string>
+    <string name="loose">खुले</string>
+    <string name="date">तारीख</string>
+    <string name="note">नोट</string>
+    <string name="optional">वैकल्पिक</string>
+
+    <!-- Language -->
+    <string name="language_title">अपनी भाषा चुनें</string>
+    <string name="language_subtitle">आप इसे सेटिंग्स में कभी भी बदल सकते हैं।</string>
+    <string name="language_hindi">हिन्दी</string>
+    <string name="language_hindi_sub">भारतीय दुकानदारों के लिए</string>
+    <string name="language_english">English</string>
+    <string name="language_english_sub">दुकानदारों और थोक व्यापारियों के लिए</string>
+    <string name="language_continue">आगे बढ़ें</string>
+
+    <!-- Account setup -->
+    <string name="account_title">मालिक का खाता</string>
+    <string name="account_subtitle">आपका डेटा इसी फ़ोन में रहता है। महत्वपूर्ण कामों के लिए मालिक का पिन सेट करें।</string>
+    <string name="phone_label">फ़ोन नंबर</string>
+    <string name="phone_placeholder">जैसे 9876543210</string>
+    <string name="pin_label">मालिक का पिन (4–6 अंक)</string>
+    <string name="pin_confirm_label">पिन की पुष्टि करें</string>
+    <string name="pin_length_error">पिन 4 से 6 अंकों का होना चाहिए</string>
+    <string name="pin_mismatch">दोनों पिन मेल नहीं खाते</string>
+    <string name="phone_error">सही 10 अंकों का भारतीय फ़ोन नंबर दर्ज करें</string>
+    <string name="account_create">खाता बनाएँ</string>
+    <string name="otp_title">लाइव SMS OTP सत्यापन</string>
+    <string name="otp_desc">स्टाफ़ लॉगिन और सुरक्षित रिकवरी के लिए स्वतः फ़ोन सत्यापन।</string>
+    <string name="otp_locked">बंद — जल्द आ रहा है</string>
+    <string name="restore_backup_onboarding">बैकअप से बहाल करना है? यहाँ आयात करें</string>
+
+    <!-- Business setup -->
+    <string name="business_title">अपना व्यवसाय सेट करें</string>
+    <string name="business_subtitle">दुकान का नाम लिखें और तैयार शुरुआती सूची लोड करने के लिए प्रकार चुनें।</string>
+    <string name="business_name_label">व्यवसाय / ब्रांड का नाम</string>
+    <string name="business_name_placeholder">जैसे आदित्य पुस्तक केंद्र</string>
+    <string name="business_name_required">अपने व्यवसाय का नाम लिखें</string>
+    <string name="business_type_label">दुकान का प्रकार</string>
+    <string name="shop_book">पुस्तक व स्टेशनरी</string>
+    <string name="shop_kirana">किराना / जनरल</string>
+    <string name="shop_electrical">इलेक्ट्रिकल / हार्डवेयर</string>
+    <string name="shop_sports">खेल सामान</string>
+    <string name="shop_custom">अन्य (जैसे साइबर कैफ़े)</string>
+    <string name="custom_type_label">अन्य दुकान का नाम</string>
+    <string name="starter_pack_title">शुरुआती सूची आयात करें</string>
+    <string name="starter_pack_desc">इस प्रकार की दुकान के सामान पहले से जोड़ें। आप बाद में संपादित या हटा सकते हैं।</string>
+    <string name="business_continue">स्थानों पर जाएँ</string>
+
+    <!-- Location setup -->
+    <string name="location_title">दुकानें और गोदाम</string>
+    <string name="location_subtitle">जहाँ भी माल रखते हैं वहाँ की दुकान और गोदाम जोड़ें। बाद में सेटिंग्स में बदल सकते हैं।</string>
+    <string name="add_shop">दुकान जोड़ें</string>
+    <string name="add_godown">गोदाम जोड़ें</string>
+    <string name="shop_label">दुकान</string>
+    <string name="godown_label">गोदाम</string>
+    <string name="location_name_hint">जैसे दुकान 1, ऊपर वाला गोदाम</string>
+    <string name="add_location">स्थान जोड़ें</string>
+    <string name="remove_location">हटाएँ</string>
+    <string name="move_up">ऊपर ले जाएँ</string>
+    <string name="move_down">नीचे ले जाएँ</string>
+    <string name="location_name_required">स्थान का नाम लिखें</string>
+    <string name="location_at_least_one">कम से कम एक सक्रिय स्थान रखें</string>
+    <string name="finish_setup">MyStock खोलें</string>
+    <string name="shop_default_1">दुकान 1</string>
+    <string name="godown_default_1">मुख्य गोदाम</string>
+
+    <!-- Navigation & Home -->
+    <string name="nav_home">होम</string>
+    <string name="nav_inventory">स्टॉक</string>
+    <string name="nav_money">पैसा</string>
+    <string name="nav_dues">उधार</string>
+    <string name="nav_menu">मेन्यू</string>
+    <string name="home_title">स्टॉक का हाल</string>
+    <string name="home_shops">दुकानें</string>
+    <string name="home_godowns">गोदाम</string>
+    <string name="home_sku_count">%1$d प्रोडक्ट</string>
+    <string name="home_shortage">%1$d कम</string>
+    <string name="home_quick_scan">QR/बारकोड स्कैन</string>
+    <string name="home_quick_transfer">माल भेजें</string>
+    <string name="home_quick_add">आइटम जोड़ें</string>
+    <string name="home_quick_shortage">कमी की सूची</string>
+    <string name="home_no_locations">अभी कोई सक्रिय स्थान नहीं है। सेटिंग्स में जोड़ें।</string>
+    <string name="home_stock_breakdown">%1$d बंडल • %2$d खुले (कुल %3$d पीस)</string>
+    <string name="home_open_items">स्टॉक खोलें</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">बारकोड / QR स्कैन करें</string>
+    <string name="scanner_permission_title">कैमरा अनुमति चाहिए</string>
+    <string name="scanner_permission_desc">MyStock बारकोड और QR पढ़ने के लिए कैमरा ऑफ़लाइन उपयोग करता है। कोई फ़ोटो अपलोड नहीं होती।</string>
+    <string name="scanner_grant">कैमरा अनुमति दें</string>
+    <string name="scanner_torch">टॉर्च</string>
+    <string name="scanner_single">एक बार</string>
+    <string name="scanner_continuous">लगातार</string>
+    <string name="scanner_hint">बारकोड या QR कोड पर कैमरा रखें</string>
+    <string name="scanner_unknown_title">यह कोड सूची में नहीं है</string>
+    <string name="scanner_unknown_desc">इस कोड को नए या मौजूदा प्रोडक्ट से जोड़ें।</string>
+    <string name="scanner_bind_existing">मौजूदा प्रोडक्ट से जोड़ें</string>
+    <string name="scanner_bind_new">नया प्रोडक्ट बनाएँ</string>
+    <string name="scanner_code_label">कोड</string>
+    <string name="scanner_known_title">स्कैन किया गया प्रोडक्ट</string>
+    <string name="scanner_plus_one">+1</string>
+    <string name="scanner_plus_bundle">+1 बंडल</string>
+    <string name="scanner_minus_one">-1</string>
+    <string name="scanner_transfer">भेजें</string>
+    <string name="scanner_unroll">बंडल खोलें</string>
+    <string name="scanner_last_scan">आख़िरी स्कैन</string>
+    <string name="scanner_no_camera">इस डिवाइस में कैमरा उपलब्ध नहीं है</string>
+    <string name="scanner_bind_success">कोड प्रोडक्ट से जुड़ गया</string>
+    <string name="scanner_manual_code">कोड मैन्युअल दर्ज करें</string>
+
+    <!-- Inventory -->
+    <string name="inventory_title">स्टॉक सूची</string>
+    <string name="filter_all">सभी</string>
+    <string name="filter_low">कम स्टॉक</string>
+    <string name="filter_fast">तेज़ बिकने वाले</string>
+    <string name="filter_dead">बेचार स्टॉक</string>
+    <string name="filter_location">स्थान</string>
+    <string name="inventory_add_item">आइटम जोड़ें</string>
+    <string name="inventory_search_hint">नाम, SKU या बारकोड खोजें</string>
+    <string name="inventory_empty">इस फ़िल्टर में कोई प्रोडक्ट नहीं</string>
+    <string name="inventory_low_badge">कम स्टॉक</string>
+    <string name="inventory_fast_badge">तेज़ बिक्री</string>
+    <string name="inventory_dead_badge">बेचार स्टॉक</string>
+    <string name="inventory_healthy_badge">स्टॉक ठीक है</string>
+    <string name="inventory_total_stock">कुल: %1$s</string>
+    <string name="inventory_adjust">स्टॉक बदलें</string>
+    <string name="inventory_edit">प्रोडक्ट संपादित करें</string>
+    <string name="inventory_export_shortage">कमी सूची साझा करें</string>
+    <string name="inventory_share_shortage_title">MyStock — कमी का ऑर्डर</string>
+    <string name="inventory_no_shortages">अभी कोई कम स्टॉक आइटम नहीं है</string>
+    <string name="inventory_pin_required">मालिक का पिन आवश्यक</string>
+    <string name="inventory_no_products">आपकी सूची खाली है। पहला प्रोडक्ट जोड़ें।</string>
+    <string name="inventory_mark_fast">तेज़ बिक्री चिह्न बदलें</string>
+    <string name="inventory_fast_movers_hint">सबसे ज़्यादा बाहर जाने वाले प्रोडक्ट</string>
+    <string name="inventory_dead_hint">%1$d दिन से कोई बिक्री नहीं</string>
+
+    <!-- Product editor -->
+    <string name="product_new_title">नया प्रोडक्ट</string>
+    <string name="product_edit_title">प्रोडक्ट संपादित करें</string>
+    <string name="product_name">प्रोडक्ट का नाम</string>
+    <string name="product_name_hint">जैसे NCERT गणित कक्षा 10</string>
+    <string name="product_category">श्रेणी</string>
+    <string name="product_sku">SKU</string>
+    <string name="product_barcode">बारकोड</string>
+    <string name="product_qr">QR कोड</string>
+    <string name="product_base_unit">मूल इकाई</string>
+    <string name="product_base_unit_hint">पीस, किताब, कॉपी, पैकेट</string>
+    <string name="product_bundle_unit">बंडल का नाम</string>
+    <string name="product_bundle_unit_hint">बंडल, कार्टन, दर्जन, रीम, सेट</string>
+    <string name="product_bundle_multiplier">एक बंडल में कितने पीस</string>
+    <string name="product_min_stock">कम स्टॉक चेतावनी (कुल पीस)</string>
+    <string name="product_dead_days">बेचार स्टॉक (दिन)</string>
+    <string name="product_photo_add">फ़ोटो जोड़ें</string>
+    <string name="product_photo_replace">फ़ोटो बदलें</string>
+    <string name="product_photo_remove">फ़ोटो हटाएँ</string>
+    <string name="product_opening_stock">शुरुआती स्टॉक</string>
+    <string name="product_location">स्थान</string>
+    <string name="product_sealed">बंद बंडल</string>
+    <string name="product_loose">खुले पीस</string>
+    <string name="product_rolled_state">रोल की स्थिति</string>
+    <string name="rolled_none">रोल नहीं</string>
+    <string name="rolled_rolled">रोल में</string>
+    <string name="rolled_unrolled">खुला हुआ</string>
+    <string name="product_save">प्रोडक्ट सहेजें</string>
+    <string name="product_required_name">प्रोडक्ट का नाम लिखें</string>
+    <string name="product_invalid_multiplier">एक बंडल में कम से कम 1 पीस होना चाहिए</string>
+    <string name="product_add_category">नई श्रेणी</string>
+
+    <!-- Stock adjustment -->
+    <string name="adjust_title">स्टॉक बदलें</string>
+    <string name="adjust_add">जोड़ें</string>
+    <string name="adjust_remove">घटाएँ</string>
+    <string name="adjust_quantity">मात्रा</string>
+    <string name="adjust_apply">बदलाव लागू करें</string>
+    <string name="adjust_manual_override">मालिक की छूट (नकारात्मक स्टॉक अनुमत)</string>
+    <string name="adjust_zero_out">इस स्थान का स्टॉक शून्य करें</string>
+    <string name="adjust_override_warning">छूट, शून्यकरण और हटाने के लिए मालिक का पिन आवश्यक है।</string>
+
+    <!-- Transfer & Unroll -->
+    <string name="transfer_title">माल भेजें</string>
+    <string name="transfer_from">से</string>
+    <string name="transfer_to">तक</string>
+    <string name="transfer_product">प्रोडक्ट</string>
+    <string name="transfer_bundles">बंडल</string>
+    <string name="transfer_units">खुले पीस</string>
+    <string name="transfer_submit">ट्रांसफ़र दर्ज करें</string>
+    <string name="transfer_same_location">दो अलग स्थान चुनें</string>
+    <string name="transfer_insufficient">स्रोत में पर्याप्त स्टॉक नहीं है</string>
+    <string name="transfer_success">ट्रांसफ़र दर्ज हो गया</string>
+    <string name="transfer_override_pin">मालिक के पिन से छूट दें</string>
+    <string name="unroll_title">बंडल खोलें / तोड़ें</string>
+    <string name="unroll_bundles">खोलने वाले बंडल</string>
+    <string name="unroll_success">बंडल खुल गया</string>
+
+    <!-- Audit log -->
+    <string name="audit_title">स्टॉक हिसाब</string>
+    <string name="audit_filter_all">सभी हरकतें</string>
+    <string name="audit_pin_verified">पिन सत्यापित</string>
+    <string name="audit_actor">%1$s द्वारा</string>
+    <string name="audit_empty">अभी कोई स्टॉक हरकत दर्ज नहीं हुई</string>
+    <string name="movement_opening">शुरुआती</string>
+    <string name="movement_purchase">खरीद</string>
+    <string name="movement_transfer">ट्रांसफ़र</string>
+    <string name="movement_sale_adj">बिक्री / सुधार</string>
+    <string name="movement_unroll">बंडल खोला</string>
+    <string name="movement_override">मैन्युअल छूट</string>
+    <string name="movement_audit_fix">हिसाब सुधार</string>
+
+    <!-- PIN dialog -->
+    <string name="pin_dialog_title">मालिक का पिन सत्यापन</string>
+    <string name="pin_dialog_desc">आगे बढ़ने के लिए 4–6 अंकों का मालिक पिन दर्ज करें।</string>
+    <string name="pin_verify">सत्यापित करें</string>
+    <string name="pin_incorrect">गलत पिन</string>
+    <string name="pin_change_title">मालिक का पिन बदलें</string>
+    <string name="pin_current">वर्तमान पिन</string>
+    <string name="pin_new">नया पिन</string>
+    <string name="pin_confirm">नया पिन दोबारा लिखें</string>
+    <string name="pin_changed">मालिक का पिन बदल गया</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_title">बैकअप और बहाली</string>
+    <string name="backup_export_json">पूरा बैकअप निर्यात करें (JSON)</string>
+    <string name="backup_export_csv">स्टॉक सूची निर्यात करें (CSV)</string>
+    <string name="backup_local">फ़ोन में बैकअप कॉपी सहेजें</string>
+    <string name="backup_restore">बैकअप से बहाल करें</string>
+    <string name="backup_share">बैकअप फ़ाइल साझा करें</string>
+    <string name="backup_cloud_sync">क्लाउड सिंक</string>
+    <string name="backup_cloud_not_configured">संस्करण 1 में क्लाउड सिंक नहीं है। JSON बैकअप को साझा करके Google Drive या WhatsApp में सहेजें।</string>
+    <string name="backup_import_success">बैकअप सफलतापूर्वक बहाल हुआ</string>
+    <string name="backup_import_error">यह बैकअप फ़ाइल नहीं पढ़ी जा सकी</string>
+    <string name="backup_pin_required">बैकअप बहाल करने से पहले मालिक का पिन आवश्यक है</string>
+    <string name="backup_schema_note">हर JSON बैकअप में MyStock स्कीमा संस्करण होता है और फ़ोन बदलने पर भी ऑफ़लाइन काम करता है।</string>
+    <string name="backup_local_saved">स्थानीय बैकअप सहेजा गया</string>
+    <string name="backup_select_file">बैकअप फ़ाइल चुनें</string>
+    <string name="backup_save_as">बैकअप का नाम रखें</string>
+
+    <!-- Shop profile -->
+    <string name="profile_title">दुकान प्रोफ़ाइल और विज़िटिंग कार्ड</string>
+    <string name="profile_display_name">दिखाया जाने वाला नाम</string>
+    <string name="profile_tagline">टैगलाइन</string>
+    <string name="profile_phone">फ़ोन</string>
+    <string name="profile_email">ईमेल</string>
+    <string name="profile_address">पता</string>
+    <string name="profile_logo">दुकान का लोगो</string>
+    <string name="profile_logo_pick">लोगो चुनें</string>
+    <string name="profile_preview">कार्ड का पूर्वावलोकन</string>
+    <string name="profile_share_card">विज़िटिंग कार्ड साझा करें</string>
+    <string name="profile_saved">दुकान प्रोफ़ाइल सहेजी गई</string>
+    <string name="profile_visit_us">आपकी भरोसेमंद पड़ोस की दुकान</string>
+
+    <!-- Money manager -->
+    <string name="money_title">पैसा हिसाब</string>
+    <string name="money_cash">नकद</string>
+    <string name="money_upi">ऑनलाइन / UPI</string>
+    <string name="money_in">आया</string>
+    <string name="money_out">गया</string>
+    <string name="money_amount">राशि (₹)</string>
+    <string name="money_amount_hint">0.00</string>
+    <string name="money_note">नोट</string>
+    <string name="money_add_entry">एंट्री जोड़ें</string>
+    <string name="money_today_in">आज आया</string>
+    <string name="money_today_out">आज गया</string>
+    <string name="money_today_net">शेष</string>
+    <string name="money_history">हाल की एंट्री</string>
+    <string name="money_empty">अभी कोई पैसे की एंट्री नहीं</string>
+    <string name="money_invalid_amount">शून्य से बड़ी राशि दर्ज करें</string>
+    <string name="money_saved">एंट्री सहेजी गई</string>
+
+    <!-- Dues / Udhar -->
+    <string name="dues_title">उधार / बकाया</string>
+    <string name="dues_receivable">लेना है</string>
+    <string name="dues_payable">देना है</string>
+    <string name="dues_add_party">पार्टी जोड़ें</string>
+    <string name="dues_party_name">पार्टी का नाम</string>
+    <string name="dues_party_phone">फ़ोन</string>
+    <string name="dues_party_direction">खाता प्रकार</string>
+    <string name="dues_balance">बकाया (₹)</string>
+    <string name="dues_adjust">बकाया बदलें</string>
+    <string name="dues_adjust_amount">राशि (₹)</string>
+    <string name="dues_empty">अभी कोई पार्टी नहीं जोड़ी गई</string>
+    <string name="dues_saved">पार्टी सहेजी गई</string>
+    <string name="dues_invalid_amount">सही राशि दर्ज करें</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_theme">थीम</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="settings_default_dead_days">डिफ़ॉल्ट बेचार स्टॉक दिन</string>
+    <string name="settings_change_pin">मालिक का पिन बदलें</string>
+    <string name="settings_manage_locations">दुकानें और गोदाम संभालें</string>
+    <string name="settings_business_details">व्यवसाय विवरण</string>
+    <string name="settings_backup_restore">बैकअप और बहाली</string>
+    <string name="settings_coming_soon">जल्द आ रहा है</string>
+    <string name="settings_audit_log">स्टॉक हिसाब</string>
+    <string name="settings_about">MyStock के बारे में</string>
+    <string name="settings_version">संस्करण %1$s (%2$d) • ऑफ़लाइन फ़र्स्ट</string>
+    <string name="settings_saved">सेटिंग सहेजी गई</string>
+    <string name="settings_currency_note">सभी राशियाँ भारतीय रुपये (₹) में पूर्ण पैसे के हिसाब से दिखाई जाती हैं।</string>
+
+    <!-- Locations manager -->
+    <string name="locations_manage_title">दुकानें और गोदाम संभालें</string>
+    <string name="locations_add_shop">दुकान जोड़ें</string>
+    <string name="locations_add_godown">गोदाम जोड़ें</string>
+    <string name="locations_toggle_active">सक्रिय</string>
+    <string name="locations_active">सक्रिय</string>
+    <string name="locations_inactive">रुका हुआ</string>
+
+    <!-- Coming soon -->
+    <string name="coming_soon_title">जल्द आ रहा है</string>
+    <string name="coming_soon_subtitle">बताएँ आपको कौन-सी सुविधा सबसे ज़्यादा चाहिए। आपकी पसंद इसी फ़ोन में सहेजी जाती है।</string>
+    <string name="coming_soon_interest">मैं चाहता हूँ</string>
+    <string name="coming_soon_interested">रुचि दर्ज ✓</string>
+    <string name="coming_soon_taps">%1$d बार दबाया</string>
+    <string name="feature_sms_title">लाइव SMS OTP सत्यापन</string>
+    <string name="feature_sms_desc">दुकान स्टाफ़ के लिए स्वतः फ़ोन सत्यापन और सुरक्षित रिकवरी।</string>
+    <string name="feature_gst_title">GST बिलिंग और थर्मल इनवॉइस</string>
+    <string name="feature_gst_desc">थर्मल प्रिंटर पर सीधे GST बिल छापें।</string>
+    <string name="feature_staff_title">स्टाफ़ भूमिका, हाज़िरी और अनुमतियाँ</string>
+    <string name="feature_staff_desc">स्टाफ़ की शिफ्ट देखें और स्टॉक बदलने की अनुमति सीमित करें।</string>
+    <string name="feature_langs_title">और भारतीय भाषाएँ</string>
+    <string name="feature_langs_desc">तमिल, मलयालम, मराठी, बंगाली और गुजराती इंटरफ़ेस।</string>
+    <string name="feature_cloud_title">पूरा क्लाउड सिंक और ऑटो-रिऑर्डर</string>
+    <string name="feature_cloud_desc">कई डिवाइस पर सिंक और वितरक से स्वतः ऑर्डर सुझाव।</string>
+
+    <!-- Common dialogs -->
+    <string name="dialog_delete_title">यह आइटम हटाएँ?</string>
+    <string name="dialog_delete_message">इससे प्रोडक्ट सूची से हट जाएगा। मालिक का पिन आवश्यक है।</string>
+    <string name="share_via">इससे साझा करें</string>
+    <string name="permission_denied">अनुमति मिली नहीं</string>
+    <string name="no_app_to_share">साझा करने के लिए कोई ऐप उपलब्ध नहीं</string>
+</resources>

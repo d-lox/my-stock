@@ -1,0 +1,16 @@
+[package]
+name = "mystock_core"
+version = "1.0.0"
+edition = "2021"
+description = "Deterministic offline inventory math core for MyStock"
+
+[lib]
+name = "mystock_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = "0.21.1"
+
+[profile.release]
+opt-level = "s"
+lto = true

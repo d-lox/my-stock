@@ -1,0 +1,56 @@
+shop_type,category,item,base_unit,bundle_unit,bundle_multiplier,min_stock_alert,rolled_state
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Maths Class 10,book,set,1,10,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Science Class 10,book,set,1,10,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT English Class 10,book,set,1,10,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Social Science Class 10,book,set,1,10,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Hindi Class 10,book,set,1,8,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Maths Class 12,book,set,1,8,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Physics Class 12,book,set,1,8,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Chemistry Class 12,book,set,1,8,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,NCERT Biology Class 12,book,set,1,8,NONE
+BOOK_STATIONERY,NCERT & School Textbooks,School Textbook Class 1–8 (Assorted),book,set,5,15,NONE
+BOOK_STATIONERY,Private Publisher Guides,RD Sharma Maths Class 10,book,set,1,6,NONE
+BOOK_STATIONERY,Private Publisher Guides,RS Aggarwal Maths Class 10,book,set,1,6,NONE
+BOOK_STATIONERY,Private Publisher Guides,HC Verma Concepts of Physics Part 1,book,set,1,5,NONE
+BOOK_STATIONERY,Private Publisher Guides,Pradeep's Chemistry Class 12,book,set,1,5,NONE
+BOOK_STATIONERY,Private Publisher Guides,Evergreen Science Class 10,book,set,1,6,NONE
+BOOK_STATIONERY,Private Publisher Guides,S Chand Social Science Class 10,book,set,1,6,NONE
+BOOK_STATIONERY,Competitive Exam Books,NCERT Exemplar Class 10,book,set,1,5,NONE
+BOOK_STATIONERY,Competitive Exam Books,Arihant JEE Main Mathematics,book,set,1,4,NONE
+BOOK_STATIONERY,Competitive Exam Books,Arihant NEET Biology,book,set,1,4,NONE
+BOOK_STATIONERY,Competitive Exam Books,R.S. Aggarwal Verbal & Non-Verbal Reasoning,book,set,1,4,NONE
+BOOK_STATIONERY,Competitive Exam Books,Lucent's General Knowledge,book,set,1,5,NONE
+BOOK_STATIONERY,Competitive Exam Books,SSC CGL Previous Year Papers,book,set,1,4,NONE
+BOOK_STATIONERY,Competitive Exam Books,UPSC NCERT Polity Summary,book,set,1,3,NONE
+BOOK_STATIONERY,Copies & Notebooks,A4 Copy 200 Pages,copy,ream,50,100,NONE
+BOOK_STATIONERY,Copies & Notebooks,A4 Copy 100 Pages,copy,ream,50,100,NONE
+BOOK_STATIONERY,Copies & Notebooks,Big Size Register Copy 180 Pages,copy,bundle,20,40,NONE
+BOOK_STATIONERY,Copies & Notebooks,Small Size Copy 100 Pages,copy,bundle,20,60,NONE
+BOOK_STATIONERY,Copies & Notebooks,Plain Copy Unruled 100 Pages,copy,bundle,20,40,NONE
+BOOK_STATIONERY,Copies & Notebooks,Squared Math Copy 120 Pages,copy,bundle,20,40,NONE
+BOOK_STATIONERY,Copies & Notebooks,Spiral Notebook A4,copy,bundle,10,20,NONE
+BOOK_STATIONERY,Assignment Paper & Charts (Rolled),Assignment Paper A4 (Rolled),sheet,roll,100,200,ROLLED
+BOOK_STATIONERY,Assignment Paper & Charts (Rolled),Assignment Paper A3 (Rolled),sheet,roll,100,200,ROLLED
+BOOK_STATIONERY,Assignment Paper & Charts (Rolled),Chart Paper White (Rolled),sheet,roll,20,40,ROLLED
+BOOK_STATIONERY,Assignment Paper & Charts (Rolled),Poster Paper Colour (Rolled),sheet,roll,10,20,ROLLED
+BOOK_STATIONERY,Assignment Paper & Charts (Rolled),Assignment Paper A4 (Unrolled Pack),sheet,pack,100,200,UNROLLED
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",Blue Ball Pen (Box of 10),pen,box,10,30,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",Black Gel Pen (Box of 10),pen,box,10,30,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",HB Pencil (Box of 10),pencil,box,10,30,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",Eraser (Pack of 10),piece,pack,10,20,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",Sharpener (Pack of 10),piece,pack,10,20,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",Highlighter Set,set,pack,5,10,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",A5 Daily Diary,piece,bundle,10,10,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",Stapler with Staples,piece,box,5,5,NONE
+BOOK_STATIONERY,"Pens, Pencils & Desk Items",Geometry Box,set,box,5,10,NONE
+BOOK_STATIONERY,Blackboards & Whiteboards,Blackboard 2x3 ft,piece,set,1,2,NONE
+BOOK_STATIONERY,Blackboards & Whiteboards,Blackboard 3x4 ft,piece,set,1,2,NONE
+BOOK_STATIONERY,Blackboards & Whiteboards,Blackboard 4x6 ft,piece,set,1,1,NONE
+BOOK_STATIONERY,Blackboards & Whiteboards,Whiteboard 2x3 ft,piece,set,1,2,NONE
+BOOK_STATIONERY,Blackboards & Whiteboards,Whiteboard 3x4 ft,piece,set,1,2,NONE
+BOOK_STATIONERY,Blackboards & Whiteboards,Whiteboard Marker Black,piece,box,10,10,NONE
+BOOK_STATIONERY,Blackboards & Whiteboards,Whiteboard Duster,piece,pack,5,5,NONE
+BOOK_STATIONERY,Sports & School Gear,School Bag Standard,piece,carton,10,10,NONE
+BOOK_STATIONERY,Sports & School Gear,Cricket Ball Leather,piece,box,6,6,NONE
+BOOK_STATIONERY,Sports & School Gear,Football Size 5,piece,carton,10,5,NONE
+BOOK_STATIONERY,Sports & School Gear,Skip Rope,piece,bundle,10,10,NONE

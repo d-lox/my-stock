@@ -1,0 +1,19 @@
+shop_type,category,item,base_unit,bundle_unit,bundle_multiplier,min_stock_alert,rolled_state
+KIRANA,Staples & Grains,Atta 5 kg,bag,carton,4,8,NONE
+KIRANA,Staples & Grains,Rice 5 kg,bag,carton,4,8,NONE
+KIRANA,Staples & Grains,Toor Dal 1 kg,pack,carton,10,20,NONE
+KIRANA,Staples & Grains,Sugar 1 kg,pack,carton,10,20,NONE
+KIRANA,Staples & Grains,Salt 1 kg,pack,carton,12,24,NONE
+KIRANA,Edible Oils & Masala,Sunflower Oil 1 L,bottle,carton,6,12,NONE
+KIRANA,Edible Oils & Masala,Mustard Oil 1 L,bottle,carton,6,12,NONE
+KIRANA,Edible Oils & Masala,Turmeric Powder 100 g,pack,box,12,24,NONE
+KIRANA,Edible Oils & Masala,Red Chilli Powder 100 g,pack,box,12,24,NONE
+KIRANA,Edible Oils & Masala,Garam Masala 100 g,pack,box,12,24,NONE
+KIRANA,"Biscuits, Snacks & Beverages",Tea Biscuit 200 g,pack,carton,12,24,NONE
+KIRANA,"Biscuits, Snacks & Beverages",Instant Noodles Pack,pack,carton,12,24,NONE
+KIRANA,"Biscuits, Snacks & Beverages",Tea Powder 250 g,pack,carton,12,24,NONE
+KIRANA,"Biscuits, Snacks & Beverages",Coffee Powder 100 g,jar,carton,6,12,NONE
+KIRANA,Household & Personal Care,Bath Soap 100 g,piece,carton,12,24,NONE
+KIRANA,Household & Personal Care,Detergent Powder 1 kg,pack,carton,6,12,NONE
+KIRANA,Household & Personal Care,Toothpaste 100 g,tube,carton,12,24,NONE
+KIRANA,Household & Personal Care,Matchbox,box,carton,50,50,NONE

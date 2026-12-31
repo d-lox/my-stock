@@ -1,0 +1,485 @@
+{
+  "shopType": "BOOK_STATIONERY",
+  "categories": [
+    {
+      "name": "NCERT & School Textbooks",
+      "items": [
+        {
+          "name": "NCERT Maths Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT Science Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT English Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT Social Science Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT Hindi Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT Maths Class 12",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT Physics Class 12",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT Chemistry Class 12",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "NCERT Biology Class 12",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 8,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "School Textbook Class 1–8 (Assorted)",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 5,
+          "minStockAlert": 15,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Private Publisher Guides",
+      "items": [
+        {
+          "name": "RD Sharma Maths Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 6,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "RS Aggarwal Maths Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 6,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "HC Verma Concepts of Physics Part 1",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Pradeep's Chemistry Class 12",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Evergreen Science Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 6,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "S Chand Social Science Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 6,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Competitive Exam Books",
+      "items": [
+        {
+          "name": "NCERT Exemplar Class 10",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Arihant JEE Main Mathematics",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 4,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Arihant NEET Biology",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 4,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "R.S. Aggarwal Verbal & Non-Verbal Reasoning",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 4,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Lucent's General Knowledge",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "SSC CGL Previous Year Papers",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 4,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "UPSC NCERT Polity Summary",
+          "baseUnit": "book",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 3,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Copies & Notebooks",
+      "items": [
+        {
+          "name": "A4 Copy 200 Pages",
+          "baseUnit": "copy",
+          "bundleUnitName": "ream",
+          "bundleMultiplier": 50,
+          "minStockAlert": 100,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "A4 Copy 100 Pages",
+          "baseUnit": "copy",
+          "bundleUnitName": "ream",
+          "bundleMultiplier": 50,
+          "minStockAlert": 100,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Big Size Register Copy 180 Pages",
+          "baseUnit": "copy",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 20,
+          "minStockAlert": 40,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Small Size Copy 100 Pages",
+          "baseUnit": "copy",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 20,
+          "minStockAlert": 60,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Plain Copy Unruled 100 Pages",
+          "baseUnit": "copy",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 20,
+          "minStockAlert": 40,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Squared Math Copy 120 Pages",
+          "baseUnit": "copy",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 20,
+          "minStockAlert": 40,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Spiral Notebook A4",
+          "baseUnit": "copy",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Assignment Paper & Charts (Rolled)",
+      "items": [
+        {
+          "name": "Assignment Paper A4 (Rolled)",
+          "baseUnit": "sheet",
+          "bundleUnitName": "roll",
+          "bundleMultiplier": 100,
+          "minStockAlert": 200,
+          "rolledState": "ROLLED"
+        },
+        {
+          "name": "Assignment Paper A3 (Rolled)",
+          "baseUnit": "sheet",
+          "bundleUnitName": "roll",
+          "bundleMultiplier": 100,
+          "minStockAlert": 200,
+          "rolledState": "ROLLED"
+        },
+        {
+          "name": "Chart Paper White (Rolled)",
+          "baseUnit": "sheet",
+          "bundleUnitName": "roll",
+          "bundleMultiplier": 20,
+          "minStockAlert": 40,
+          "rolledState": "ROLLED"
+        },
+        {
+          "name": "Poster Paper Colour (Rolled)",
+          "baseUnit": "sheet",
+          "bundleUnitName": "roll",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "ROLLED"
+        },
+        {
+          "name": "Assignment Paper A4 (Unrolled Pack)",
+          "baseUnit": "sheet",
+          "bundleUnitName": "pack",
+          "bundleMultiplier": 100,
+          "minStockAlert": 200,
+          "rolledState": "UNROLLED"
+        }
+      ]
+    },
+    {
+      "name": "Pens, Pencils & Desk Items",
+      "items": [
+        {
+          "name": "Blue Ball Pen (Box of 10)",
+          "baseUnit": "pen",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 30,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Black Gel Pen (Box of 10)",
+          "baseUnit": "pen",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 30,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "HB Pencil (Box of 10)",
+          "baseUnit": "pencil",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 30,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Eraser (Pack of 10)",
+          "baseUnit": "piece",
+          "bundleUnitName": "pack",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Sharpener (Pack of 10)",
+          "baseUnit": "piece",
+          "bundleUnitName": "pack",
+          "bundleMultiplier": 10,
+          "minStockAlert": 20,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Highlighter Set",
+          "baseUnit": "set",
+          "bundleUnitName": "pack",
+          "bundleMultiplier": 5,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "A5 Daily Diary",
+          "baseUnit": "piece",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Stapler with Staples",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 5,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Geometry Box",
+          "baseUnit": "set",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 5,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Blackboards & Whiteboards",
+      "items": [
+        {
+          "name": "Blackboard 2x3 ft",
+          "baseUnit": "piece",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 2,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Blackboard 3x4 ft",
+          "baseUnit": "piece",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 2,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Blackboard 4x6 ft",
+          "baseUnit": "piece",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 1,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Whiteboard 2x3 ft",
+          "baseUnit": "piece",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 2,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Whiteboard 3x4 ft",
+          "baseUnit": "piece",
+          "bundleUnitName": "set",
+          "bundleMultiplier": 1,
+          "minStockAlert": 2,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Whiteboard Marker Black",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Whiteboard Duster",
+          "baseUnit": "piece",
+          "bundleUnitName": "pack",
+          "bundleMultiplier": 5,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "Sports & School Gear",
+      "items": [
+        {
+          "name": "School Bag Standard",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Cricket Ball Leather",
+          "baseUnit": "piece",
+          "bundleUnitName": "box",
+          "bundleMultiplier": 6,
+          "minStockAlert": 6,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Football Size 5",
+          "baseUnit": "piece",
+          "bundleUnitName": "carton",
+          "bundleMultiplier": 10,
+          "minStockAlert": 5,
+          "rolledState": "NONE"
+        },
+        {
+          "name": "Skip Rope",
+          "baseUnit": "piece",
+          "bundleUnitName": "bundle",
+          "bundleMultiplier": 10,
+          "minStockAlert": 10,
+          "rolledState": "NONE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "appId": "com.mystock.app",
+  "exportedAt": 1767196800000,
+  "businesses": [
+    {
+      "id": "11111111-1111-1111-1111-111111111111",
+      "name": "Aditya Pustak Kendra",
+      "shopType": "BOOK_STATIONERY",
+      "customShopTypeLabel": null,
+      "iconKey": "boxes",
+      "ownerPhone": "9876543210",
+      "ownerPinHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "pinSalt": "0123456789abcdef0123456789abcdef",
+      "createdAt": 1767196800000,
+      "updatedAt": 1767196800000
+    }
+  ],
+  "locations": [
+    {
+      "id": "22222222-2222-2222-2222-222222222221",
+      "businessId": "11111111-1111-1111-1111-111111111111",
+      "name": "Shop 1",
+      "type": "SHOP",
+      "sortOrder": 0,
+      "isActive": true
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222222",
+      "businessId": "11111111-1111-1111-1111-111111111111",
+      "name": "Main Godown",
+      "type": "GODOWN",
+      "sortOrder": 1,
+      "isActive": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "33333333-3333-3333-3333-333333333331",
+      "businessId": "11111111-1111-1111-1111-111111111111",
+      "name": "Copies & Notebooks",
+      "parentId": null,
+      "sortOrder": 0
+    }
+  ],
+  "products": [
+    {
+      "id": "44444444-4444-4444-4444-444444444441",
+      "businessId": "11111111-1111-1111-1111-111111111111",
+      "categoryId": "33333333-3333-3333-3333-333333333331",
+      "sku": "A4-200",
+      "barcode": "9788176252271",
+      "qrPayload": null,
+      "name": "A4 Copy 200 Pages",
+      "photoUri": null,
+      "baseUnit": "copy",
+      "bundleUnitName": "ream",
+      "bundleMultiplier": 50,
+      "minStockAlert": 100,
+      "deadStockDays": 60,
+      "isStarterItem": true,
+      "isActive": true,
+      "updatedAt": 1767196800000
+    }
+  ],
+  "stockBalances": [
+    {
+      "id": "55555555-5555-5555-5555-555555555551",
+      "productId": "44444444-4444-4444-4444-444444444441",
+      "locationId": "22222222-2222-2222-2222-222222222221",
+      "sealedBundles": 2,
+      "looseUnits": 15,
+      "rolledState": "NONE",
+      "updatedAt": 1767196800000
+    }
+  ],
+  "stockMovements": [
+    {
+      "id": "66666666-6666-6666-6666-666666666661",
+      "businessId": "11111111-1111-1111-1111-111111111111",
+      "productId": "44444444-4444-4444-4444-444444444441",
+      "fromLocationId": null,
+      "toLocationId": "22222222-2222-2222-2222-222222222221",
+      "movementType": "OPENING",
+      "deltaBundles": 2,
+      "deltaUnits": 15,
+      "actorLabel": "Owner",
+      "note": null,
+      "pinVerified": false,
+      "createdAt": 1767196800000
+    }
+  ],
+  "moneyEntries": [],
+  "dueParties": [],
+  "shopProfiles": [
+    {
+      "businessId": "11111111-1111-1111-1111-111111111111",
+      "displayName": "Aditya Pustak Kendra",
+      "tagline": "Books & Stationery",
+      "phone": "9876543210",
+      "email": null,
+      "address": "Main Market, Lucknow",
+      "logoUri": null,
+      "updatedAt": 1767196800000
+    }
+  ],
+  "featureInterests": [],
+  "appPrefs": [
+    { "key": "language", "value": "hi" },
+    { "key": "onboarded", "value": "true" }
+  ]
+}
