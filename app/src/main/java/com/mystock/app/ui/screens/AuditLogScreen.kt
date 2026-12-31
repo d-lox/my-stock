@@ -51,7 +51,7 @@ fun AuditLogScreen(vm: MyStockViewModel) {
                 modifier = Modifier.horizontalScroll(rememberScrollState())
             ) {
                 MovementFilter.entries.forEach { f ->
-                    FilterPill(stringResource(if (f == MovementFilter.ALL) R.string.audit_filter_all else movementLabel(f.name)),
+                    FilterPill(if (f == MovementFilter.ALL) stringResource(R.string.audit_filter_all) else movementLabel(f.name),
                         filter == f, { filter = f })
                 }
             }

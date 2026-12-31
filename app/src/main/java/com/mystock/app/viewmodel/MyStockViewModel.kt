@@ -43,6 +43,7 @@ class MyStockViewModel(application: Application) : AndroidViewModel(application)
 
     val business = repository.observeBusiness().stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
     val businessId = business.map { it?.id.orEmpty() }.distinctUntilChanged()
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), "")
 
     val language = MutableStateFlow("hi")
     val themeMode = MutableStateFlow(ThemeMode.SYSTEM)

@@ -67,6 +67,14 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      - name: Upload exported Room schema
+        uses: actions/upload-artifact@v4
+        with:
+          name: MyStock-room-schema
+          path: app/schemas/**
+          if-no-files-found: ignore
+          retention-days: 30
+
   release-apk:
     name: Build Signed Release APK & AAB
     if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
