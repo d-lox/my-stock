@@ -91,10 +91,6 @@ android {
         unitTests.isReturnDefaultValues = true
     }
 
-    // Optional local AAPT2 override (useful on non-x86 build hosts); CI uses SDK build-tools.
-    System.getenv("MYSTOCK_AAPT2_OVERRIDE")?.takeIf { it.isNotBlank() }?.let { overridePath ->
-        androidResources.aapt2FromMavenOverride = file(overridePath)
-    }
 }
 
 ksp {
