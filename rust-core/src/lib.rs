@@ -76,7 +76,7 @@ pub fn validate_transfer(
 mod jni_bridge {
     use super::*;
     use jni::objects::{JClass, JString};
-    use jni::sys::{jboolean, jint, jintArray, JNI_FALSE, JNI_TRUE};
+    use jni::sys::{jboolean, jint, jintArray, jstring, JNI_FALSE, JNI_TRUE};
     use jni::JNIEnv;
 
     #[no_mangle]
@@ -106,7 +106,7 @@ mod jni_bridge {
 
     #[no_mangle]
     pub extern "system" fn Java_com_mystock_app_core_NativeCore_nativeNormalizeSku(
-        env: JNIEnv,
+        mut env: JNIEnv,
         _class: JClass,
         raw: JString,
     ) -> jstring {
@@ -118,7 +118,7 @@ mod jni_bridge {
 
     #[no_mangle]
     pub extern "system" fn Java_com_mystock_app_core_NativeCore_nativeChecksumValid(
-        env: JNIEnv,
+        mut env: JNIEnv,
         _class: JClass,
         code: JString,
     ) -> jboolean {
@@ -167,7 +167,7 @@ mod tests {
 
     #[test]
     fn validates_ean13_checksum() {
-        assert!(is_valid_barcode_checksum("9788176252271"));
+        assert!(is_valid_barcode_checksum("9788176252270"));
         assert!(!is_valid_barcode_checksum("9788176252275"));
         assert!(is_valid_barcode_checksum("MYSTOCK-QR-42"));
     }

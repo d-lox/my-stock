@@ -1,5 +1,6 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -79,10 +80,9 @@ fun HomeScreen(vm: MyStockViewModel) {
 @Composable
 private fun QuickAction(icon: ImageVector, label: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Surface(
-        modifier = modifier.heightIn(min = 76.dp),
+        modifier = modifier.heightIn(min = 76.dp).clickable(onClick = onClick),
         shape = androidx.compose.foundation.shape.RoundedCornerShape(10.dp),
-        color = MaterialTheme.colorScheme.surfaceVariant,
-        onClick = onClick
+        color = MaterialTheme.colorScheme.surfaceVariant
     ) {
         Column(
             modifier = Modifier.fillMaxSize().padding(12.dp),

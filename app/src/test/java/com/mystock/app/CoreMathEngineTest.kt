@@ -30,7 +30,7 @@ class CoreMathEngineTest {
     @Test
     fun normalizesSkuAndValidatesBarcodes() {
         assertEquals("NCERT MATHS CLASS-10", CoreMathEngine.normalizeSku("  ncert  maths  class-10 "))
-        assertTrue(CoreMathEngine.isValidBarcodeChecksum("9788176252271"))
+        assertTrue(CoreMathEngine.isValidBarcodeChecksum("9788176252270"))
         assertFalse(CoreMathEngine.isValidBarcodeChecksum("9788176252275"))
         assertTrue(CoreMathEngine.isValidBarcodeChecksum("MYSTOCK-QR-42"))
         assertFalse(CoreMathEngine.isValidBarcodeChecksum(""))
