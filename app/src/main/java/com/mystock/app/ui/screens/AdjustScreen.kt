@@ -1,5 +1,6 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Modifier
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -16,7 +17,6 @@ import com.mystock.app.data.repository.MovementTypes
 import com.mystock.app.ui.components.*
 import com.mystock.app.viewmodel.MyStockViewModel
 
-@OptIn(ExperimentalMaterial3Api::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun StockAdjustScreen(vm: MyStockViewModel, productId: String, locationId: String, rolledState: String) {

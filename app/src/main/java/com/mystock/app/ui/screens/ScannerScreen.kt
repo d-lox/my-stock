@@ -49,7 +49,6 @@ import kotlinx.coroutines.launch
 import java.util.concurrent.Executors
 
 @OptIn(ExperimentalMaterial3Api::class)
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ScannerScreen(vm: MyStockViewModel) {
     val context = LocalContext.current

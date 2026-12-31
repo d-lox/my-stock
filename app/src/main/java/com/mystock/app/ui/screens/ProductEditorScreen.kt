@@ -26,7 +26,6 @@ import kotlinx.coroutines.flow.first
 import java.io.File
 
 @OptIn(ExperimentalMaterial3Api::class)
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ProductEditorScreen(vm: MyStockViewModel, productId: String?, barcode: String?, qrPayload: String?) {
     val context = LocalContext.current

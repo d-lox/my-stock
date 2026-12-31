@@ -27,7 +27,6 @@ import com.mystock.app.ui.navigation.AppRoute
 import com.mystock.app.viewmodel.MyStockViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun InventoryScreen(vm: MyStockViewModel) {
     val context = LocalContext.current
@@ -62,9 +61,10 @@ fun InventoryScreen(vm: MyStockViewModel) {
                 title = { Text(stringResource(R.string.inventory_title)) },
                 actions = {
                     IconButton(onClick = {
-                        vm.buildShortageText(stringResource(R.string.inventory_share_shortage_title)) { text ->
+                        val shortageTitle = context.getString(R.string.inventory_share_shortage_title)
+                        vm.buildShortageText(shortageTitle) { text ->
                             if (text.isBlank()) vm.showMessage(context.getString(R.string.inventory_no_shortages))
-                            else UiHelpers.shareText(context, stringResource(R.string.inventory_share_shortage_title), text)
+                            else UiHelpers.shareText(context, shortageTitle, text)
                         }
                     }) { Icon(Icons.Default.Share, contentDescription = stringResource(R.string.inventory_export_shortage)) }
                     IconButton(onClick = { vm.navigate(AppRoute.ProductEditor()) }) {
@@ -141,7 +141,7 @@ fun InventoryScreen(vm: MyStockViewModel) {
             title = stringResource(R.string.dialog_delete_title),
             message = stringResource(R.string.dialog_delete_message),
             onConfirm = {
-                vm.deleteProduct(item.product, stringResource(R.string.inventory_pin_required)) {
+                vm.deleteProduct(item.product, context.getString(R.string.inventory_pin_required)) {
                     vm.showMessage(context.getString(R.string.settings_saved))
                 }
             },

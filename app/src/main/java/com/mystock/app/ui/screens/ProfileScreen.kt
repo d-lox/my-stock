@@ -95,10 +95,10 @@ fun ShopProfileScreen(vm: MyStockViewModel) {
             })
             SecondaryButton(stringResource(R.string.profile_share_card), onClick = {
                 val lines = buildList {
-                    add(displayName.ifBlank { stringResource(R.string.app_name) })
+                    add(displayName.ifBlank { context.getString(R.string.app_name) })
                     if (tagline.isNotBlank()) add(tagline)
-                    add(stringResource(R.string.brand_tagline))
-                    if (phone.isNotBlank()) add("${stringResource(R.string.profile_phone)}: $phone")
+                    add(context.getString(R.string.brand_tagline))
+                    if (phone.isNotBlank()) add("${context.getString(R.string.profile_phone)}: $phone")
                     if (email.isNotBlank()) add(email)
                     if (address.isNotBlank()) add(address)
                 }

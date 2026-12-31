@@ -2,6 +2,10 @@ package com.mystock.app.core
 
 /** Deterministic math facade: native Rust when present, pure Kotlin otherwise. */
 object CoreBridge {
+    const val TRANSFER_OK = CoreMathEngine.TRANSFER_OK
+    const val TRANSFER_INSUFFICIENT = CoreMathEngine.TRANSFER_INSUFFICIENT
+    const val TRANSFER_INVALID_ARGS = CoreMathEngine.TRANSFER_INVALID_ARGS
+
     val engineLabel: String
         get() = if (NativeCore.available) "Rust (mystock_core)" else "Kotlin fallback (CoreMathEngine)"
 

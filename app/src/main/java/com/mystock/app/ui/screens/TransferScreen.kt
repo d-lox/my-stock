@@ -1,5 +1,6 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Modifier
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -16,7 +17,6 @@ import com.mystock.app.data.repository.RolledStates
 import com.mystock.app.ui.components.*
 import com.mystock.app.viewmodel.MyStockViewModel
 
-@OptIn(ExperimentalMaterial3Api::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TransferScreen(vm: MyStockViewModel, initialProductId: String?, initialFromLocationId: String?) {
@@ -129,7 +129,6 @@ fun TransferScreen(vm: MyStockViewModel, initialProductId: String?, initialFromL
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ListPicker(label: String, options: List<Pair<String, String>>, selected: String, onSelect: (String) -> Unit) {

@@ -5,7 +5,8 @@ import android.content.Intent
 import androidx.core.content.FileProvider
 import java.io.File
 
-fun shareText(context: Context, subject: String, text: String): Boolean {
+object UiHelpers {
+    fun shareText(context: Context, subject: String, text: String): Boolean {
     val intent = Intent(Intent.ACTION_SEND).apply {
         type = "text/plain"
         putExtra(Intent.EXTRA_SUBJECT, subject)
@@ -17,7 +18,7 @@ fun shareText(context: Context, subject: String, text: String): Boolean {
     }.getOrDefault(false)
 }
 
-fun shareFile(context: Context, file: File, mimeType: String): Boolean {
+    fun shareFile(context: Context, file: File, mimeType: String): Boolean {
     val uri = FileProvider.getUriForFile(context, "com.mystock.app.fileprovider", file)
     val intent = Intent(Intent.ACTION_SEND).apply {
         type = mimeType
@@ -28,4 +29,5 @@ fun shareFile(context: Context, file: File, mimeType: String): Boolean {
         context.startActivity(Intent.createChooser(intent, context.getString(com.mystock.app.R.string.share_via)))
         true
     }.getOrDefault(false)
+}
 }

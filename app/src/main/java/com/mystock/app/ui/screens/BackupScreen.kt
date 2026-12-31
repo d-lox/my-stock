@@ -50,7 +50,7 @@ fun BackupScreen(vm: MyStockViewModel) {
             if (content.isNullOrBlank()) {
                 vm.showMessage(context.getString(R.string.backup_import_error))
             } else {
-                vm.requestPin(stringResource(R.string.backup_pin_required)) {
+                vm.requestPin(context.getString(R.string.backup_pin_required)) {
                     vm.importSnapshotJson(content) { result ->
                         when (result) {
                             is com.mystock.app.data.repository.BackupImportResult.Success ->

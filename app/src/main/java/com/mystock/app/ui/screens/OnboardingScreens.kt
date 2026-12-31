@@ -1,5 +1,6 @@
 package com.mystock.app.ui.screens
 
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.Image
